@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bylta: what should the kids wear today?</title>
+<meta name="description" content="Bylta tells you what your preschoolers should wear every day: winter overall or rain gear, layers, mittens and a pack list. Built on SMHI, Yr and how your own kids run warm or cold.">
+<link rel="canonical" href="https://bylta.app/en/">
+<link rel="alternate" hreflang="sv" href="https://bylta.app/">
+<link rel="alternate" hreflang="en" href="https://bylta.app/en/">
+<meta name="theme-color" content="#121826">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bylta">
+<meta property="og:title" content="Bylta: what should the kids wear today?">
+<meta property="og:description" content="Bylta tells you what your preschoolers should wear every day: winter overall or rain gear, layers, mittens and a pack list. Built on SMHI, Yr and how your own kids run warm or cold.">
+<meta property="og:url" content="https://bylta.app/en/">
+<meta property="og:image" content="https://bylta.app/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script>try{var t=localStorage.getItem("bylta-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-color-scheme",t)}catch(e){}</script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 5.5h2"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+</defs></svg>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../images/apple-touch-icon.png" alt="" width="32" height="32">Bylta</a>
+    <nav class="nav" aria-label="Main">
+      <a class="wide" href="./#try">Try it</a>
+      <a class="wide" href="./#features">Features</a>
+      <a class="wide" href="./#bayes">How it learns</a>
+      <a href="../" hreflang="sv" lang="sv">Svenska</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch light/dark theme" title="Switch light/dark theme"><span aria-hidden="true">◐</span></button>
+      <a class="btn btn-small" href="./#get">Coming to iPhone</a>
+    </nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"></div>
+</header>
+
+<div class="band hero">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <a class="pill" href="#bayes"><b>New</b>A Bayesian model that learns each child <span aria-hidden="true">→</span></a>
+      <h1>Rain gear or <span class="snow">winter</span> <span class="rain">overall?</span><br>Bylta knows.</h1>
+      <p class="lead">Bylta tells you what your preschoolers should wear, every morning. Outerwear, layers, mittens and what goes in the bag. Built for the grey zone around 0&nbsp;°C, where weather apps give up.</p>
+      <div class="cta-row">
+        <a class="btn btn-wool" href="#get"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>Coming to iPhone<small>Hear when it launches</small></span></a>
+        <a class="btn btn-ghost" href="#try"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span>Try the model<small>Drag the sliders below</small></span></a>
+      </div>
+      <p class="hero-meta"><span>SMHI + Yr + Open-Meteo</span><span>Learns your kids</span><span>No account</span><span>Your data stays with you</span></p>
+    </div>
+    <div class="hero-art">
+      <div class="phone tilt"><img src="../images/en-today.jpg" width="1100" height="2389" alt="Bylta on iPhone: one card per child with outerwear, layers, accessories and a pack list." fetchpriority="high"></div>
+      <div class="float float-a">🌧️ Slush after lunch: <b>+1&nbsp;°C</b> and 4&nbsp;mm of rain yesterday</div>
+      <div class="float float-b">🎒 Also pack: <b>winter overall</b></div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="works" aria-label="Built on">
+    <div class="wrap"><p>Built on</p><ul><li>SMHI</li><li>Yr / MET Norway</li><li>Open-Meteo</li><li>iCloud</li><li>Widgets</li><li>Live Activity</li></ul></div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="kicker">The 07:15 problem</p>
+        <h2>+1&nbsp;°C. Snow yesterday. Two sets in the hallway.</h2>
+        <p class="lead" style="margin-inline:auto">Weather apps tell you the temperature. Bylta tells you what to put on your kids.</p>
+      </div>
+      <div class="story">
+      <article class="reveal"><p class="time">06:45</p><p>The forecast says “sleet, maybe”. Is it wet snow that soaks into the overall, or dry snow that just bounces off?</p></article>
+      <article class="reveal"><p class="time">07:15</p><p>Lined rain gear or the winter overall? Pick wrong and it's a soaked overall by ten, or a shivering four-year-old at pickup.</p></article>
+      <article class="reveal"><p class="time">16:30</p><p>“How was today?” One tap. Bylta learns that your child runs cold, and chooses warmer next time.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="try">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Try it</p>
+        <h2>Drag the weather and see what Bylta picks</h2>
+        <p class="lead">This is a simplified version of the app's real decision model, running in your browser. The bars show the probability that each outfit is the best choice, with all the uncertainty weighed in.</p>
+      </div>
+      <div class="try">
+        <form class="controls reveal" data-try onsubmit="return false">
+          <div class="control"><label for="temp">Temperature <output>+1 °C</output></label><input id="temp" name="temp" type="range" min="-12" max="26" step="1" value="1"><div class="ends"><span>−12 °C</span><span>+26 °C</span></div></div>
+          <div class="control"><label for="rain">Chance of precipitation <output>40 %</output></label><input id="rain" name="rain" type="range" min="0" max="100" step="5" value="40"><div class="ends"><span>0 %</span><span>100 %</span></div></div>
+          <div class="control"><label for="wind">Wind <output>3 m/s</output></label><input id="wind" name="wind" type="range" min="0" max="14" step="1" value="3"><div class="ends"><span>Calm</span><span>Strong</span></div></div>
+          <div class="control"><label for="child">The child <output></output></label><input id="child" name="child" type="range" min="-3" max="3" step="0.5" value="0"><div class="ends"><span>Runs cold</span><span>Runs warm</span></div></div>
+        </form>
+        <div class="reveal">
+          <div class="card" data-try-card aria-live="polite">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true">☂️</div>
+              <div><div class="card-name">Your child today</div><div class="card-title">…</div></div>
+              <svg class="ring" viewBox="0 0 54 54" aria-hidden="true"><circle class="bg" cx="27" cy="27" r="22"/><circle class="fg" cx="27" cy="27" r="22"/><text x="27" y="27">–</text></svg>
+            </div>
+            <div class="posterior"><div class="t">Probability of being the best choice</div><div class="posterior-rows"></div></div>
+            <p class="why"></p>
+          </div>
+          <p class="try-note">In the app, Bylta also weighs the ground (slush, mud, frost), goes hour by hour through the outdoor times, and uses what it has learned about your own kids.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Features</p>
+        <h2>Every hallway decision, settled the night before</h2>
+      </div>
+      <div class="bento">
+      <article class="cell wide reveal"><div class="ico" aria-hidden="true">🧒</div><h3>One card per child</h3><p>Outerwear first, then layers, hat, mittens and boots, and finally the pack list. Two siblings can get different clothes on the same day.</p><div class="chips"><span class="chip">🐑 Wool base layer</span><span class="chip">🧶 Fleece</span><span class="chip">🧤 Lined mittens</span><span class="chip">👢 Lined boots</span></div></article>
+      <article class="cell wide reveal"><div class="ico" aria-hidden="true">🔁</div><h3>Change after lunch</h3><p>Frost in the morning and slush after lunch? Bylta says: overall in the morning, rain gear in the bag for the afternoon.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">💬</div><h3>Why?</h3><p>Every recommendation comes with a reason: “Expect slush after lunch (+1&nbsp;°C): 4&nbsp;mm of rain in the last 24 h.”</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🎒</div><h3>The pack list</h3><p>Spare mittens, wool socks, a dry change, and “pack the other set” on days that could go either way.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🌙</div><h3>Tomorrow</h3><p>See tomorrow in the evening and lay the clothes out before bedtime.</p></article>
+      <article class="cell dark wide reveal"><div class="ico" aria-hidden="true">📱</div><h3>Widgets and morning view</h3><p>The kids' clothes on your home and lock screen, and in the Dynamic Island from breakfast to drop-off.</p><div class="lock"><div class="row"><span class="tile rain">☂️</span><span><span class="who">Alva</span><br>Lined rain gear</span></div><div class="row"><span class="tile snow">❄️</span><span><span class="who">Ville</span><br>Winter overall</span></div></div></article>
+      <article class="cell wide reveal"><div class="ico" aria-hidden="true">👨‍👩‍👧</div><h3>The whole family</h3><p>Invite the other parent through iCloud. Same kids, same settings, and both of you can answer “How was it?”. Teachers' and the kids' own answers count too.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🌸</div><h3>All year round</h3><p>Winter overall in January, softshell in April, sun hat and sunscreen in July. Warm summer rain? Light clothes, rain gear in the bag.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">⏰</div><h3>Your outdoor times</h3><p>Set when the kids are outside, and only those hours count. The forecast can be for your location or the preschool's.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🇸🇪</div><h3>Made for Swedish preschool</h3><p>Lined rain trousers, sandpits, outdoor time 9–11 and 14–16. In Swedish, with English as an option.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Smarter than a thermometer</p>
+        <h2>The hard zone around zero</h2>
+        <p class="lead">+1&nbsp;°C can be snow, rain or slush. Bylta looks at what actually decides it.</p>
+      </div>
+      <div class="signals">
+      <div class="signal reveal"><h3>Wet-bulb temperature</h3><p>Snow or rain is decided by the wet-bulb temperature (Stull 2011), not the thermometer. +1&nbsp;°C in dry air can still be snow.</p></div>
+      <div class="signal reveal"><h3>The ground</h3><p>Frozen, snow-covered, slushy or muddy. From the last day's rain and melt, and thaw during the day.</p></div>
+      <div class="signal reveal"><h3>Wind at child height</h3><p>Preschoolers are a metre tall, not ten. The wind is scaled to their height.</p></div>
+      <div class="signal reveal"><h3>Only the hours that matter</h3><p>Only the hours the kids are outside count: 9–11 and 14–16 unless you change them.</p></div>
+      <div class="signal reveal"><h3>Three forecasts</h3><p>SMHI, Yr and Open-Meteo are blended. The source that has been most right where you live counts most.</p></div>
+      <div class="signal reveal"><h3>Your spot</h3><p>The forecast is for your exact location, and distant weather stations are weighed against a model for your point.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="bayes">
+    <div class="wrap bayes-grid">
+      <div class="reveal">
+        <p class="kicker" style="color:var(--teal-soft)">How it learns</p>
+        <h2>Bayesian at heart</h2>
+        <p class="lead">Bylta starts from reasonable assumptions, updates them with your feedback and SMHI's measurements, and chooses clothes by weighing all the uncertainty that remains. Nothing is a black box: the app's Model screen draws every probability distribution.</p>
+        <ul class="learned">
+        <li><span class="n">1</span><span><b>How warm each child runs.</b> Every 🥶 😊 🥵 shifts and narrows the estimate. Teachers' answers weigh most, the kids' least.</span></li>
+        <li><span class="n">2</span><span><b>Siblings learn from each other.</b> A shared family effect means a new child starts from what the others have taught the app.</span></li>
+        <li><span class="n">3</span><span><b>The limits of each outfit.</b> “Lined rain gear works down to 0&nbsp;°C” is a starting guess that feedback moves.</span></li>
+        <li><span class="n">4</span><span><b>Getting wet.</b> How often your child actually gets wet when the weather says 30&nbsp;%. The sandpit counts.</span></li>
+        <li><span class="n">5</span><span><b>Which forecast to trust.</b> Each source's error against SMHI's measurements, as a distribution that updates every day.</span></li>
+        </ul>
+      </div>
+      <div class="hero-art reveal">
+        <div class="phone"><img src="../images/en-model.jpg" width="1100" height="2389" alt="Bylta's Model screen: probability distributions for how warm two children run, compared with the starting guess." loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="privacy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Privacy</p>
+        <h2>Your kids' data stays with you</h2>
+        <p class="lead">No accounts, no analytics, no tracking. The kids' names and all feedback live on your phone.</p>
+      </div>
+      <div class="split">
+      <article class="reveal"><h3>On your phone</h3><p>Kids, settings and feedback are stored locally in the app. Nothing is sent to us. We have no server.</p></article>
+      <article class="reveal"><h3>Only coordinates to the weather</h3><p>To fetch the forecast, your location (rounded) goes to SMHI, MET Norway and Open-Meteo. No names, no kids.</p></article>
+      <article class="reveal"><h3>The family via your iCloud</h3><p>If you share with the other parent, it goes through your own iCloud. Apple stores it; we can't see it.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="closing" id="get">
+  <canvas class="hero-canvas" aria-hidden="true" style="opacity:.35"></canvas>
+  <div class="wrap" style="position:relative">
+    <div class="section-head reveal">
+      <p class="kicker" style="color:var(--teal-soft)">Coming to iPhone</p>
+      <h2>Want to try Bylta this winter?</h2>
+      <p class="lead">Bylta is for iPhone (iOS 17 and later) and on its way to the App Store. Email us and we'll let you know when you can try it.</p>
+      <div class="cta-row">
+        <a class="btn btn-wool" href="mailto:hej@bylta.app?subject=I%27d%20like%20to%20try%20Bylta"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Email hej@bylta.app<small>hej@bylta.app</small></span></a>
+      </div>
+    </div>
+    <div class="closing-grid">
+      <div><h3>Bylta</h3><a href="./#try">Try it</a><a href="./#features">Features</a><a href="./#bayes">How it learns</a></div>
+      <div><h3>Help</h3><a href="support.html">Support and FAQ</a><a href="mailto:hej@bylta.app">hej@bylta.app</a></div>
+      <div><h3>Privacy</h3><a href="privacy.html">Privacy policy</a><a href="./#privacy">Privacy in short</a></div>
+    </div>
+    <div class="foot"><span>Made in Sweden by Christoffer Mattsson Langseth.</span><span>Weather data: SMHI (CC BY 4.0), MET Norway (CC BY 4.0), Open-Meteo (CC BY 4.0).</span></div>
+  </div>
+</section>
+</body>
+</html>

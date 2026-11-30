@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integritet – Bylta</title>
+<meta name="description" content="Hur Bylta hanterar dina och dina barns uppgifter: allt stannar på telefonen, och bara koordinater skickas till vädertjänsterna.">
+<link rel="canonical" href="https://bylta.app/integritet.html">
+<link rel="alternate" hreflang="sv" href="https://bylta.app/integritet.html">
+<link rel="alternate" hreflang="en" href="https://bylta.app/en/privacy.html">
+<meta name="theme-color" content="#121826">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bylta">
+<meta property="og:title" content="Integritet – Bylta">
+<meta property="og:description" content="Hur Bylta hanterar dina och dina barns uppgifter: allt stannar på telefonen, och bara koordinater skickas till vädertjänsterna.">
+<meta property="og:url" content="https://bylta.app/integritet.html">
+<meta property="og:image" content="https://bylta.app/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("bylta-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-color-scheme",t)}catch(e){}</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 5.5h2"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+</defs></svg>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="images/apple-touch-icon.png" alt="" width="32" height="32">Bylta</a>
+    <nav class="nav" aria-label="Huvudmeny">
+      <a class="wide" href="./#try">Testa</a>
+      <a class="wide" href="./#features">Funktioner</a>
+      <a class="wide" href="./#bayes">Så lär den sig</a>
+      <a href="en/privacy.html" hreflang="en" lang="en">English</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Byt ljust/mörkt tema" title="Byt ljust/mörkt tema"><span aria-hidden="true">◐</span></button>
+      <a class="btn btn-small" href="./#get">Snart på iPhone</a>
+    </nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"></div>
+</header>
+
+<main id="main" class="wrap prose">
+
+<p class="kicker">Integritet</p>
+<h1>Integritetspolicy</h1>
+<p>Bylta är byggd så att uppgifter om dig och dina barn stannar hos dig. Det finns inga konton, ingen analys, ingen reklam och ingen spårning, varken i appen eller på den här webbplatsen. Vi (utvecklaren) har ingen server som tar emot dina uppgifter.</p>
+
+<h2>Det som sparas på telefonen</h2>
+<p>Barnens namn, ålder och inställningar, utetiderna, förskolans plats, er feedback (”för kallt”, ”lagom” osv., med anteckningar) och dagens väderunderlag sparas lokalt i appen. Widgetarna och morgonvyn på låsskärmen läser samma data på telefonen; inget skickas via någon server för att visa dem.</p>
+
+<h2>Plats och väder</h2>
+<p>För att hämta prognosen använder appen telefonens position (om du tillåter det) eller förskolans sparade plats. Koordinaterna, avrundade till fyra decimaler, skickas till:</p>
+<ul>
+<li><strong>SMHI</strong> (opendata.smhi.se): prognos och mätstationernas observationer.</li>
+<li><strong>MET Norway / Yr</strong> (api.met.no): prognos. Appen identifierar sig som Bylta, som MET kräver; inget som identifierar dig skickas.</li>
+<li><strong>Open-Meteo</strong> (open-meteo.com): prognos och senaste dygnets väder för er plats.</li>
+</ul>
+<p>Inga namn, barn eller feedback skickas till vädertjänsterna, bara koordinater. Vädertjänsterna kan som alla webbservrar logga förfrågningar. För att visa ortnamnet (t.ex. ”Södermalm”) används Apples geokodning i iOS.</p>
+
+<h2>Dela med den andra föräldern (valfritt)</h2>
+<p>Om du delar familjen synkas barn, inställningar och feedback via din egen iCloud (Apples CloudKit), och delas bara med de personer du bjuder in. Apple lagrar uppgifterna enligt Apples integritetspolicy; vi kan inte läsa dem. Du kan sluta dela eller lämna familjen när som helst i appens inställningar.</p>
+
+<h2>Barn</h2>
+<p>Bylta används av föräldrar. Appen samlar inte in uppgifter från barn och skickar inga uppgifter om barn någonstans utanför telefonen och, om du väljer det, din iCloud.</p>
+
+<h2>Radera</h2>
+<p>Ta bort ett barn i appens inställningar, eller radera appen, så försvinner uppgifterna från telefonen. Delad familjedata tas bort från iCloud när den som äger delningen slutar dela.</p>
+
+<h2>Den här webbplatsen</h2>
+<p>bylta.app är en statisk webbplats på GitHub Pages. Den sätter inga kakor och har ingen analys. Ditt val av ljust eller mörkt tema sparas bara i din webbläsare. GitHub kan som värd logga förfrågningar som vilken webbserver som helst.</p>
+
+<h2>Frågor</h2>
+<p>Mejla <a href="mailto:hej@bylta.app">hej@bylta.app</a>.</p>
+<p><em>Senast uppdaterad: 30 november 2026.</em></p>
+
+</main>
+
+<section class="closing" id="get">
+  <canvas class="hero-canvas" aria-hidden="true" style="opacity:.35"></canvas>
+  <div class="wrap" style="position:relative">
+    <div class="section-head reveal">
+      <p class="kicker" style="color:var(--teal-soft)">Snart på iPhone</p>
+      <h2>Vill du testa Bylta i vinter?</h2>
+      <p class="lead">Bylta finns för iPhone (iOS 17 och senare) och är på väg till App Store. Mejla så hör vi av oss när du kan testa.</p>
+      <div class="cta-row">
+        <a class="btn btn-wool" href="mailto:hej@bylta.app?subject=Jag%20vill%20testa%20Bylta"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Mejla hej@bylta.app<small>hej@bylta.app</small></span></a>
+      </div>
+    </div>
+    <div class="closing-grid">
+      <div><h3>Bylta</h3><a href="./#try">Testa</a><a href="./#features">Funktioner</a><a href="./#bayes">Så lär den sig</a></div>
+      <div><h3>Hjälp</h3><a href="support.html">Support och vanliga frågor</a><a href="mailto:hej@bylta.app">hej@bylta.app</a></div>
+      <div><h3>Integritet</h3><a href="integritet.html">Integritetspolicy</a><a href="./#privacy">Kort om integritet</a></div>
+    </div>
+    <div class="foot"><span>Gjord i Sverige av Christoffer Mattsson Langseth.</span><span>Väderdata: SMHI (CC BY 4.0), MET Norway (CC BY 4.0), Open-Meteo (CC BY 4.0).</span></div>
+  </div>
+</section>
+</body>
+</html>

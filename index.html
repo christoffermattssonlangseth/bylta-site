@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bylta: vad ska barnen ha på sig idag?</title>
+<meta name="description" content="Bylta säger vad förskolebarnen ska ha på sig varje dag: vinteroverall eller galonkläder, lager, vantar och packlista. Byggd på SMHI, Yr och hur just dina barn brukar frysa.">
+<link rel="canonical" href="https://bylta.app/">
+<link rel="alternate" hreflang="sv" href="https://bylta.app/">
+<link rel="alternate" hreflang="en" href="https://bylta.app/en/">
+<meta name="theme-color" content="#121826">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bylta">
+<meta property="og:title" content="Bylta: vad ska barnen ha på sig idag?">
+<meta property="og:description" content="Bylta säger vad förskolebarnen ska ha på sig varje dag: vinteroverall eller galonkläder, lager, vantar och packlista. Byggd på SMHI, Yr och hur just dina barn brukar frysa.">
+<meta property="og:url" content="https://bylta.app/">
+<meta property="og:image" content="https://bylta.app/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("bylta-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-color-scheme",t)}catch(e){}</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 5.5h2"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+</defs></svg>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="images/apple-touch-icon.png" alt="" width="32" height="32">Bylta</a>
+    <nav class="nav" aria-label="Huvudmeny">
+      <a class="wide" href="./#try">Testa</a>
+      <a class="wide" href="./#features">Funktioner</a>
+      <a class="wide" href="./#bayes">Så lär den sig</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Byt ljust/mörkt tema" title="Byt ljust/mörkt tema"><span aria-hidden="true">◐</span></button>
+      <a class="btn btn-small" href="./#get">Snart på iPhone</a>
+    </nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"></div>
+</header>
+
+<div class="band hero">
+  <canvas class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <a class="pill" href="#bayes"><b>Nytt</b>Bayesiansk modell som lär känna varje barn <span aria-hidden="true">→</span></a>
+      <h1>Galonbyxor eller <span class="snow">vinter</span><span class="rain">overall?</span><br>Bylta vet.</h1>
+      <p class="lead">Bylta säger vad förskolebarnen ska ha på sig, varje morgon. Ytterkläder, lager, vantar och vad som ska ligga i väskan. Byggd för gråzonen runt noll grader, där väderappar ger upp.</p>
+      <div class="cta-row">
+        <a class="btn btn-wool" href="#get"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>Snart på iPhone<small>Få besked när den släpps</small></span></a>
+        <a class="btn btn-ghost" href="#try"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span>Testa modellen<small>Dra i reglagen här nedanför</small></span></a>
+      </div>
+      <p class="hero-meta"><span>SMHI + Yr + Open-Meteo</span><span>Lär känna dina barn</span><span>Ingen inloggning</span><span>Data stannar hos dig</span></p>
+    </div>
+    <div class="hero-art">
+      <div class="phone tilt"><img src="images/sv-today.jpg" width="1100" height="2389" alt="Bylta på iPhone: ett kort per barn med ytterkläder, lager, tillbehör och packlista." fetchpriority="high"></div>
+      <div class="float float-a">🌧️ Slask efter lunch: <b>+1&nbsp;°C</b> och 4&nbsp;mm regn i går</div>
+      <div class="float float-b">🎒 Packa även: <b>vinteroverall</b></div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="works" aria-label="Bygger på">
+    <div class="wrap"><p>Bygger på</p><ul><li>SMHI</li><li>Yr / MET Norway</li><li>Open-Meteo</li><li>iCloud</li><li>Widgets</li><li>Live Activity</li></ul></div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="kicker">07:15-problemet</p>
+        <h2>Plus en grad. Snö i går. Byxor i hallen.</h2>
+        <p class="lead" style="margin-inline:auto">Väderappar säger hur många grader det är. Bylta säger vad barnen ska ha på sig.</p>
+      </div>
+      <div class="story">
+      <article class="reveal"><p class="time">06:45</p><p>Prognosen säger ”snöblandat, kanske”. Är det blötsnö som smälter in i overallen, eller torr snö som bara studsar av?</p></article>
+      <article class="reveal"><p class="time">07:15</p><p>Fodrade galonbyxor eller vinteroverall? Ett fel val betyder blöt overall vid tio, eller en frusen fyraåring vid hämtning.</p></article>
+      <article class="reveal"><p class="time">16:30</p><p>”Hur var dagen?” Ett tryck. Bylta lär sig att just ditt barn fryser lätt, och väljer varmare nästa gång.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="try">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Testa</p>
+        <h2>Dra i vädret och se vad Bylta väljer</h2>
+        <p class="lead">Det här är en förenklad version av appens riktiga beslutsmodell, direkt i webbläsaren. Staplarna visar sannolikheten att varje plagg är det bästa valet, med all osäkerhet invägd.</p>
+      </div>
+      <div class="try">
+        <form class="controls reveal" data-try onsubmit="return false">
+          <div class="control"><label for="temp">Temperatur <output>+1 °C</output></label><input id="temp" name="temp" type="range" min="-12" max="26" step="1" value="1"><div class="ends"><span>−12 °C</span><span>+26 °C</span></div></div>
+          <div class="control"><label for="rain">Risk för nederbörd <output>40 %</output></label><input id="rain" name="rain" type="range" min="0" max="100" step="5" value="40"><div class="ends"><span>0 %</span><span>100 %</span></div></div>
+          <div class="control"><label for="wind">Vind <output>3 m/s</output></label><input id="wind" name="wind" type="range" min="0" max="14" step="1" value="3"><div class="ends"><span>Stilla</span><span>Hårt</span></div></div>
+          <div class="control"><label for="child">Barnet <output></output></label><input id="child" name="child" type="range" min="-3" max="3" step="0.5" value="0"><div class="ends"><span>Fryser lätt</span><span>Går varmt</span></div></div>
+        </form>
+        <div class="reveal">
+          <div class="card" data-try-card aria-live="polite">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true">☂️</div>
+              <div><div class="card-name">Ditt barn idag</div><div class="card-title">…</div></div>
+              <svg class="ring" viewBox="0 0 54 54" aria-hidden="true"><circle class="bg" cx="27" cy="27" r="22"/><circle class="fg" cx="27" cy="27" r="22"/><text x="27" y="27">–</text></svg>
+            </div>
+            <div class="posterior"><div class="t">Sannolikhet att vara bästa valet</div><div class="posterior-rows"></div></div>
+            <p class="why"></p>
+          </div>
+          <p class="try-note">I appen räknar Bylta dessutom med markläget (slask, lera, frost), timme för timme under utetiderna, och vad den har lärt sig om just dina barn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Funktioner</p>
+        <h2>Allt som avgörs i hallen, avgjort kvällen innan</h2>
+      </div>
+      <div class="bento">
+      <article class="cell wide reveal"><div class="ico" aria-hidden="true">🧒</div><h3>Ett kort per barn</h3><p>Ytterkläder överst, sedan lager, mössa, vantar och skor, och sist packlistan. Två syskon kan få olika kläder samma dag.</p><div class="chips"><span class="chip">🐑 Underställ i ull</span><span class="chip">🧶 Fleece</span><span class="chip">🧤 Fodrade vantar</span><span class="chip">👢 Fodrade stövlar</span></div></article>
+      <article class="cell wide reveal"><div class="ico" aria-hidden="true">🔁</div><h3>Byt efter lunch</h3><p>Frost på morgonen och slask efter lunch? Bylta säger: overall på förmiddagen, galonkläder i väskan till eftermiddagen.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">💬</div><h3>Varför?</h3><p>Varje rekommendation har en förklaring: ”Räkna med slask efter lunch (+1&nbsp;°C): 4&nbsp;mm regn senaste dygnet.”</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🎒</div><h3>Packlistan</h3><p>Extra vantar, ullstrumpor, torrt ombyte, och ”packa det andra setet” de dagar vädret kan gå åt båda hållen.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🌙</div><h3>Imorgon</h3><p>Se morgondagen på kvällen och lägg fram kläderna innan läggdags.</p></article>
+      <article class="cell dark wide reveal"><div class="ico" aria-hidden="true">📱</div><h3>Widgets och morgonvy</h3><p>Barnens kläder på hem- och låsskärmen, och i Dynamic Island från frukost till lämning.</p><div class="lock"><div class="row"><span class="tile rain">☂️</span><span><span class="who">Alva</span><br>Fodrade galonkläder</span></div><div class="row"><span class="tile snow">❄️</span><span><span class="who">Ville</span><br>Vinteroverall</span></div></div></article>
+      <article class="cell wide reveal"><div class="ico" aria-hidden="true">👨‍👩‍👧</div><h3>Hela familjen</h3><p>Bjud in den andra föräldern via iCloud. Samma barn, samma inställningar, och båda kan svara på ”Hur blev det?”. Pedagogernas och barnens svar räknas också.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🌸</div><h3>Året runt</h3><p>Vinteroverall i januari, skaljacka i april, solhatt och solkräm i juli. Varmt sommarregn? Lätta kläder, galon i väskan.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">⏰</div><h3>Era utetider</h3><p>Ändra när barnen är ute, så räknas bara de timmarna. Prognosen kan gälla din plats eller förskolans.</p></article>
+      <article class="cell reveal"><div class="ico" aria-hidden="true">🇸🇪</div><h3>Byggd för svensk förskola</h3><p>Fodrade galonbyxor, sandlådor, utevistelse 9–11 och 14–16. På svenska, med engelska som alternativ.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Smartare än en termometer</p>
+        <h2>Den svåra zonen runt noll</h2>
+        <p class="lead">Plus en grad kan vara snö, regn eller slask. Bylta tittar på det som faktiskt avgör.</p>
+      </div>
+      <div class="signals">
+      <div class="signal reveal"><h3>Våttemperatur</h3><p>Snö eller regn avgörs av våttemperaturen (Stull 2011), inte av termometern. +1&nbsp;°C i torr luft kan fortfarande vara snö.</p></div>
+      <div class="signal reveal"><h3>Markläget</h3><p>Frusen, snötäckt, slaskig eller lerig. Från senaste dygnets regn och smältning, och tö under dagen.</p></div>
+      <div class="signal reveal"><h3>Vind i barnhöjd</h3><p>Förskolebarn är en meter långa, inte tio. Vinden räknas om till deras höjd.</p></div>
+      <div class="signal reveal"><h3>Bara utetiderna</h3><p>Bara timmarna barnen är ute räknas: 9–11 och 14–16 om du inte ändrar.</p></div>
+      <div class="signal reveal"><h3>Tre prognoser</h3><p>SMHI, Yr och Open-Meteo vägs ihop. Källan som stämt bäst där du bor väger tyngst.</p></div>
+      <div class="signal reveal"><h3>Er plats</h3><p>Prognosen gäller er exakta plats, och mätstationer långt bort vägs ned mot en modell för just er punkt.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="bayes">
+    <div class="wrap bayes-grid">
+      <div class="reveal">
+        <p class="kicker" style="color:var(--teal-soft)">Så lär den sig</p>
+        <h2>Bayesiansk i grunden</h2>
+        <p class="lead">Bylta börjar med rimliga antaganden, uppdaterar dem med er feedback och SMHI:s mätningar, och väljer kläder genom att väga in all osäkerhet som finns kvar. Inget är en svart låda: appens Modell-skärm ritar varje sannolikhetsfördelning.</p>
+        <ul class="learned">
+        <li><span class="n">1</span><span><b>Hur varmt varje barn går.</b> Varje 🥶 😊 🥵 flyttar och smalnar av uppskattningen. Pedagogers svar väger mest, barnens minst.</span></li>
+        <li><span class="n">2</span><span><b>Syskon lär av varandra.</b> En gemensam familjeeffekt gör att ett nytt barn börjar med det de andra har lärt appen.</span></li>
+        <li><span class="n">3</span><span><b>Klädernas gränser.</b> ”Fodrade galon räcker till 0&nbsp;°C” är en startgissning som feedback flyttar.</span></li>
+        <li><span class="n">4</span><span><b>Att bli blöt.</b> Hur ofta just ditt barn blir blött när vädret säger 30&nbsp;%. Sandlådan räknas.</span></li>
+        <li><span class="n">5</span><span><b>Vilken prognos att lita på.</b> Varje källas fel mot SMHI:s mätningar, som en fördelning som uppdateras varje dag.</span></li>
+        </ul>
+      </div>
+      <div class="hero-art reveal">
+        <div class="phone"><img src="images/sv-model.jpg" width="1100" height="2389" alt="Modell-skärmen i Bylta: sannolikhetsfördelningar för hur varmt två barn går, jämförda med startgissningen." loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="privacy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Integritet</p>
+        <h2>Dina barns data stannar hos dig</h2>
+        <p class="lead">Inga konton, ingen analys, ingen spårning. Barnens namn och all feedback finns på din telefon.</p>
+      </div>
+      <div class="split">
+      <article class="reveal"><h3>På telefonen</h3><p>Barn, inställningar och feedback sparas lokalt i appen. Inget skickas till oss. Vi har ingen server.</p></article>
+      <article class="reveal"><h3>Bara koordinater till vädret</h3><p>För att hämta prognosen skickas er position (avrundad) till SMHI, MET Norway och Open-Meteo. Inga namn, inga barn.</p></article>
+      <article class="reveal"><h3>Familjen via din iCloud</h3><p>Delar du med den andra föräldern går det via din egen iCloud. Apple lagrar det; vi kan inte se det.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="closing" id="get">
+  <canvas class="hero-canvas" aria-hidden="true" style="opacity:.35"></canvas>
+  <div class="wrap" style="position:relative">
+    <div class="section-head reveal">
+      <p class="kicker" style="color:var(--teal-soft)">Snart på iPhone</p>
+      <h2>Vill du testa Bylta i vinter?</h2>
+      <p class="lead">Bylta finns för iPhone (iOS 17 och senare) och är på väg till App Store. Mejla så hör vi av oss när du kan testa.</p>
+      <div class="cta-row">
+        <a class="btn btn-wool" href="mailto:hej@bylta.app?subject=Jag%20vill%20testa%20Bylta"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Mejla hej@bylta.app<small>hej@bylta.app</small></span></a>
+      </div>
+    </div>
+    <div class="closing-grid">
+      <div><h3>Bylta</h3><a href="./#try">Testa</a><a href="./#features">Funktioner</a><a href="./#bayes">Så lär den sig</a></div>
+      <div><h3>Hjälp</h3><a href="support.html">Support och vanliga frågor</a><a href="mailto:hej@bylta.app">hej@bylta.app</a></div>
+      <div><h3>Integritet</h3><a href="integritet.html">Integritetspolicy</a><a href="./#privacy">Kort om integritet</a></div>
+    </div>
+    <div class="foot"><span>Gjord i Sverige av Christoffer Mattsson Langseth.</span><span>Väderdata: SMHI (CC BY 4.0), MET Norway (CC BY 4.0), Open-Meteo (CC BY 4.0).</span></div>
+  </div>
+</section>
+</body>
+</html>
